@@ -63,4 +63,12 @@ public class CityList {
         }
         throw new NoSuchElementException("No element found");
     }
+
+    /**
+     * Counts how many cities are in a CityList
+     * @return amount of cities in a CityList
+     */
+    public int countCities() {
+        return cities.size();
+    }
 }

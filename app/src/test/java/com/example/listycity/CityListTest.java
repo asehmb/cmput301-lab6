@@ -73,4 +73,12 @@ public class CityListTest {
             cityList.delete(city);
         });
     }
+
+    @Test
+    public void testCountCities() {
+        CityList cityList = mockCityList();
+        City city = new City("Vancouver", "BC");
+        cityList.add(city);
+        assertEquals(2, cityList.countCities());
+    }
 }
